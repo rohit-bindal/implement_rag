@@ -43,5 +43,5 @@ def process_query(query):
     print("Open ai call completed", openai_response.choices[0].message.content)
     return openai_response.choices[0].message.content
 
-process_query("How LLM works?")
+# process_query("How LLM works?")
     

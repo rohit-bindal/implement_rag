@@ -1,2 +1,11 @@
 .env
 LLMs.pdf
+
+.venv
+
+.DS_Store
+
+rag_venv
+
+__pycache__
+dump.rdb
